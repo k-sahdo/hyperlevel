@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hyper Level | Catálogo de Jogos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="css/estilo.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-hl">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><i class="bi bi-controller"></i> HYPER <span>LEVEL</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.php">Entrar</a></li>
+        <li class="nav-item"><a class="nav-link" href="cadastro.php">Cadastrar</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-4">
+  <section class="hero text-center">
+    <h1>Suba de <span>nível</span><br>a sua coleção</h1>
+    <p class="lead text-secondary my-4">
+      Organize os jogos que você já zerou, os que está jogando e os que estão na fila.<br>
+      Dê nota, classifique por gênero e nunca mais esqueça um título.
+    </p>
+    <a href="login.php" class="btn btn-hl btn-lg me-2">Entrar</a>
+    <a href="cadastro.php" class="btn btn-outline-hl btn-lg">Criar conta</a>
+  </section>
+
+  <section class="row g-4 mt-2">
+    <div class="col-md-4">
+      <div class="card card-hl p-4 h-100 text-center">
+        <i class="bi bi-collection-play fs-1 text-danger"></i>
+        <h3 class="h5 mt-3">Catálogo completo</h3>
+        <p class="text-secondary mb-0">Cadastre jogos com gênero, nota, status, descrição e capa.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card card-hl p-4 h-100 text-center">
+        <i class="bi bi-funnel fs-1 text-danger"></i>
+        <h3 class="h5 mt-3">Busca e filtro</h3>
+        <p class="text-secondary mb-0">Encontre qualquer jogo pelo título ou filtrando por gênero.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card card-hl p-4 h-100 text-center">
+        <i class="bi bi-shield-lock fs-1 text-danger"></i>
+        <h3 class="h5 mt-3">Área protegida</h3>
+        <p class="text-secondary mb-0">Só usuários autenticados acessam e editam a coleção.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer-hl mt-5 py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+    <span>&copy; 2026 Hyper Level — Catálogo de Jogos</span>
+    <span>HTML · CSS · JavaScript · PHP · MySQL</span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
